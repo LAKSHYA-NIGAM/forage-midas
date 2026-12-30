@@ -21,5 +21,6 @@ jobs:
           distribution: 'temurin'
           cache: maven
 
-      - name: Compile and Test Foundation Classes
-        run: mvn test-compile
+      - name: Compile and run tests
+        # Tasks 2 to 5 are left out: they are exercises that wait for a debugger.
+        run: mvn -B test -Dtest='TransactionModelTest,TransactionProcessingTest,TaskOneTests'
